@@ -12,6 +12,7 @@ This project analyzes the UCI Online Retail transactional dataset to understand 
 - Explore revenue trends, product performance, country contribution, and customer behaviour.
 - Apply RFM (Recency, Frequency, Monetary) customer segmentation.
 - Use descriptive statistics and visualizations to investigate distributions, relationships, and outliers.
+- Perform a formal non-parametric hypothesis test comparing invoice-level revenue distributions across months.
 - Export summarized business findings for reporting.
 
 ## Technology stack
@@ -106,6 +107,7 @@ The notebook reads the raw workbook using a path relative to the notebook locati
 - Product and country revenue analysis
 - Customer purchase frequency and RFM segmentation
 - Correlation, descriptive statistics, revenue distributions, and outlier analysis
+- Kruskal–Wallis hypothesis test comparing monthly invoice-revenue distributions (H ≈ 3,492.27; p < 1e-300; reject H₀ at α = 0.05). This observational result indicates monthly distributions are not all identical; it does not establish causation.
 - Exported KPI summaries and business insights
 
 ## Business recommendations
