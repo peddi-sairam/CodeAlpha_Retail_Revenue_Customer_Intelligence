@@ -107,7 +107,7 @@ The notebook reads the raw workbook using a path relative to the notebook locati
 - Product and country revenue analysis
 - Customer purchase frequency and RFM segmentation
 - Correlation, descriptive statistics, revenue distributions, and outlier analysis
-- Kruskal–Wallis hypothesis test comparing monthly invoice-revenue distributions (H ≈ 3,492.27; p < 1e-300; reject H₀ at α = 0.05). This observational result indicates monthly distributions are not all identical; it does not establish causation.
+- Kruskal–Wallis hypothesis test comparing monthly invoice-revenue distributions (H ≈ 112.55; p ≈ 1.87e-18; reject H₀ at α = 0.05). This observational result indicates monthly distributions are not all identical; it does not establish causation.
 - Exported KPI summaries and business insights
 
 ## Business recommendations
